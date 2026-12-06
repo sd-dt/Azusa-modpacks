@@ -1,3 +1,77 @@
+# Azusa 整合包
+
+[简体中文](README.md) | [English](README_EN.md)
+
+![icon](icon.png)
+
+> **sd_dt** 的 Minecraft 客户端整合包发布仓库。
+> 当前主线：**1.21.11 / Fabric 0.20.1**；历史线见下方「26.2 / 26.3 归档」。
+
+---
+
+## 下载
+
+| 版本 | Minecraft | 加载器 | 说明 |
+|---|---|---|---|
+| **v3.0.0-1.21.11-via** | 1.21.11 | Fabric 0.20.1 | **最新** · 当前主线 |
+| v2.0.5-superfps-vulkan-26.3 | 26.3 | Fabric 0.20.1 | 26.3 测试线 |
+| v2.0.5test-26.3 | 26.3 | Fabric 0.20.1 | 26.3 测试线 |
+| v2.1.3-26.2 | 26.2 | Fabric 0.19.5 | 26.2 稳定线（最终版）|
+| v2.1.2-26.2 | 26.2 | Fabric 0.19.5 | 历史 |
+| v2.1.1-26.2 | 26.2 | Fabric 0.19.5 | 历史 |
+| v2.1-26.2 | 26.2 | Fabric 0.19.5 | 历史 |
+| v2.0-26.2 | 26.2 | Fabric 0.19.5 | 历史 |
+| v2.0-test-26.2 | 26.2 | Fabric 0.19.5 | 历史 |
+
+所有版本在 [Releases](https://github.com/sd-dt/Azusa-modpacks/releases) 页面下载。
+
+---
+
+## v3.0.0-1.21.11-via
+
+**Minecraft 1.21.11 + Fabric 0.20.1**，ViaFabricPlus 跨版本支持。
+
+| 项 | 内容 |
+|---|---|
+| 文件 | `Azusa-v3.0.0-1.21.11-via.mrpack` |
+| 大小 | 597.2 MB |
+| SHA256 | `F3A5103DDB7CE09F3ADDDB9A18561C096A9D042A14BC7755A683CF01D501B214` |
+| 模组 | 138 个（含 2 个 `.disabled`）|
+| 配置 | 461 个文件 |
+| 光影 | Complementary Reimagined / Unbound + Euphoria Patches 等 |
+| 材质包 | 7 个 |
+
+**内含：**
+
+```
+overrides/
+├── mods/               138 文件  (含 2 个 .disabled)
+├── config/             461 文件  (含 MuoniumPlayer 的 Skija 原生库)
+├── shaderpacks/      3,297 文件
+├── resourcepacks/        7 文件
+├── CustomSkinLoader/   486 文件
+├── options.txt
+└── servers.dat
+```
+
+**导入：**
+
+- **PCL**：版本管理 → 导入整合包
+- **Modrinth App**：拖入窗口，或 Add instance → From file
+- **手动**：解开 .mrpack，把 `overrides/` 内容复制到实例根目录
+
+**注意：**
+
+- 整合包不含游戏本体和 Fabric Loader，启动器会自动下载
+- `config/muonium/qishui-backend/` 已排除（音乐流缓存，运行时会自动重建）
+- 两个 `.disabled` 后缀的模组保持禁用状态，需要时去掉后缀即可启用
+
+---
+
+# 26.2 / 26.3 归档
+
+以下为早期 26.2 / 26.3 线的技术文档，保留备查。
+
 ﻿# Azusa 26.2 / 26.3
 
 **简体中文** | [English](README_EN.md)
